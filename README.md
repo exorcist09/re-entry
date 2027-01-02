@@ -1,27 +1,53 @@
-# re-entry
+<div align="center">
+  <img src="assets/re-entry.png" alt="Re-entry logo" width="180" />
+  <h1>Re-entry</h1>
+  <p><strong>A gentler way back to the present.</strong></p>
+  <p>A research-driven, local-first companion for people who want to regain control of their attention and return to the things that matter to them.</p>
+</div>
 
-**A task-aware companion that makes it easier to return to the present.**
+## Why Re-entry?
 
-Re-entry is an early product concept for people who find themselves drifting away from a task into daydreaming. Instead of asking people to spend more time tracking their thoughts, the goal is to make restarting everyday work feel effortless.
+Not every daydream is a problem. Imagination can be meaningful, creative, or restful. But when immersive fantasy becomes difficult to control, it can compete with studying, work, sleep, relationships, and ordinary daily routines. Sometimes someone notices after an hour; sometimes they repeatedly drift back into a fantasy moments after noticing; sometimes they continue an everyday activity while mentally somewhere else.
 
-## The experience
+A reminder alone does not solve all three problems. Re-entry explores how to help people **notice, choose, reconnect, and resume** at the moment they want to return.
 
-- Set an intention: choose the task you want to work on and your next small step.
-- Choose optional, gentle check-ins by voice or notification. Inactivity can be a timing signal, not proof of someone's mental state.
-- When you notice you have drifted, tap Re-enter to recover your last task context and see one manageable next action.
-- Snooze, dismiss, or turn off prompts whenever you want.
+## What we are exploring
 
-## First MVP
+- Gentle awareness cues that are useful without becoming another distraction.
+- A low-friction return flow for people who notice on their own, notice late, or struggle to disengage after noticing.
+- Personalized, optional strategies for different contexts: music, pacing, sedentary work, transitions, and recurring urges.
+- A clear next action and preserved task context, rather than a generic command to focus.
+- Private, lightweight reflection and feedback that are optional and never punitive.
+- Cross-device access, accessible prompts, and local AI only where it demonstrably helps.
 
-A lightweight desktop companion with task checkpoints, configurable reminders, and a one-click return-to-task flow. The first prototype will focus on the re-entry experience rather than dashboards, streaks, or detailed tracking.
+These are **research hypotheses**, not promised features. The existing desktop-checkpoint concept is one possible starting point, not a locked roadmap.
+
+## Research library
+
+Start with [the research index](docs/README.md). The library separates peer-reviewed findings, community reports, product hypotheses, and proposed validation.
+
+| Document | Focus |
+|---|---|
+| [Evidence landscape](docs/evidence/README.md) | What the research can and cannot establish |
+| [Spectrum and user journeys](docs/spectrum/README.md) | Different patterns, awareness levels, and lived contexts |
+| [Community research](docs/community/README.md) | Themes from public community discussions |
+| [Intervention library](docs/interventions/README.md) | Before, during, and after unwanted drift |
+| [Product concepts](docs/features/README.md) | Candidate features, risks, and prioritization |
+| [Detection and notices](docs/signals/README.md) | Humble signals, user-controlled reminders, false positives |
+| [Design and flows](docs/experience/README.md) | UX, copy, accessibility, and edge cases |
+| [Privacy and architecture](docs/privacy/README.md) | Local-first design, permissions, and safe AI |
+| [Validation and metrics](docs/validation/README.md) | Interviews, prototype experiments, measurement |
+| [Roadmap and decisions](docs/roadmap/README.md) | MVP choices, unresolved questions, and stop criteria |
+| [Source register](docs/sources/README.md) | Papers and community sources |
 
 ## Principles
 
-- User control and consent come first.
-- Private by default; collect only what is necessary.
-- No judgment, punishment, or claims to detect thoughts.
-- No medical or therapeutic claims. This is a personal productivity and wellbeing aid, not a diagnostic tool or treatment.
+1. The person's chosen goals matter more than time spent in an imaginary world.
+2. Our app cannot observe thoughts. We do not infer daydreaming from inactivity.
+3. The user can always ignore, snooze, pause, or exit.
+4. Preserve attention, privacy, and agency. No shame, coercion, punitive streaks, or always-on surveillance.
+5. Re-entry is a wellbeing and productivity concept, not a diagnostic tool, treatment, or substitute for professional support.
 
 ## Status
 
-Concept stage. The next step is to prototype the experience and validate it with consenting users.
+Discovery and research. No product capability or clinical effectiveness is claimed yet. The next milestone is to validate the recovery experience with consenting users and select the smallest valuable prototype.
